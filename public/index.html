@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelSpot — Destinations & Réservations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">TS</div>
+      <div>
+        <div class="brand-title">TravelSpot</div>
+        <div class="brand-sub">Destinations • Réservations • Conseils</div>
+      </div>
+    </div>
+
+    <nav class="navlinks">
+      <a class="active" href="index.html">Destinations</a>
+      <a href="reservations.html">Réservations</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Planifiez votre voyage en quelques minutes.</h1>
+        <p>
+          Trouvez des destinations recommandées, comparez des options (bus, train, avion)
+          et gérez vos réservations dans une interface simple et professionnelle.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">+50</div>
+            <div class="stat-label">Destinations (extensible)</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Transports (bus/train/avion)</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Consultation</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="panel">
+          <h2>Rechercher & filtrer</h2>
+
+          <div class="filters">
+            <input id="q" class="input" placeholder="Recherche (ville, pays, description...)" />
+
+            <select id="type" class="input">
+              <option value="">Type (tous)</option>
+              <option value="Ville">Ville</option>
+              <option value="Plage">Plage</option>
+              <option value="Nature">Nature</option>
+            </select>
+
+            <select id="budget" class="input">
+              <option value="">Budget (tous)</option>
+              <option value="Petit">Petit</option>
+              <option value="Moyen">Moyen</option>
+              <option value="Élevé">Élevé</option>
+            </select>
+
+            <select id="season" class="input">
+              <option value="">Saison (toutes)</option>
+              <option value="Printemps">Printemps</option>
+              <option value="Été">Été</option>
+              <option value="Automne">Automne</option>
+              <option value="Hiver">Hiver</option>
+            </select>
+
+            <button id="btnSearch" class="btn">Appliquer</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Suggestions de destinations</h2>
+        <p class="muted" id="count"></p>
+      </div>
+
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <strong>TravelSpot</strong> — Plateforme de réservation touristique
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>

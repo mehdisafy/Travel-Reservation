@@ -1,0 +1,86 @@
+[
+  { "id": 1, "name": "Marrakech", "country": "Maroc", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville impériale connue pour sa médina et ses souks.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 2, "name": "Casablanca", "country": "Maroc", "type": "Ville", "budget": "Moyen", "bestSeason": "Toute l'année", "description": "Centre économique du Maroc.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 3, "name": "Agadir", "country": "Maroc", "type": "Plage", "budget": "Moyen", "bestSeason": "Été", "description": "Station balnéaire moderne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 4, "name": "Fès", "country": "Maroc", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Ville historique et culturelle.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 5, "name": "Tanger", "country": "Maroc", "type": "Ville", "budget": "Moyen", "bestSeason": "Été", "description": "Porte entre l'Europe et l'Afrique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 6, "name": "Chefchaouen", "country": "Maroc", "type": "Nature", "budget": "Petit", "bestSeason": "Printemps", "description": "Ville bleue du Rif.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 7, "name": "Rabat", "country": "Maroc", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Capitale administrative du Maroc.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 8, "name": "Ouarzazate", "country": "Maroc", "type": "Nature", "budget": "Petit", "bestSeason": "Automne", "description": "Porte du désert.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 9, "name": "Essaouira", "country": "Maroc", "type": "Plage", "budget": "Petit", "bestSeason": "Été", "description": "Ville côtière artistique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 10, "name": "Meknès", "country": "Maroc", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Ville impériale calme.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 11, "name": "Paris", "country": "France", "type": "Ville", "budget": "Élevé", "bestSeason": "Printemps", "description": "Capitale de la France.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 12, "name": "Lyon", "country": "France", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Capitale gastronomique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 13, "name": "Marseille", "country": "France", "type": "Plage", "budget": "Moyen", "bestSeason": "Été", "description": "Ville portuaire méditerranéenne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 14, "name": "Madrid", "country": "Espagne", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Capitale espagnole animée.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 15, "name": "Barcelone", "country": "Espagne", "type": "Plage", "budget": "Moyen", "bestSeason": "Été", "description": "Ville touristique et culturelle.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 16, "name": "Rome", "country": "Italie", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville antique et historique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 17, "name": "Milan", "country": "Italie", "type": "Ville", "budget": "Élevé", "bestSeason": "Automne", "description": "Capitale de la mode.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 18, "name": "Venise", "country": "Italie", "type": "Ville", "budget": "Élevé", "bestSeason": "Printemps", "description": "Ville des canaux.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 19, "name": "Berlin", "country": "Allemagne", "type": "Ville", "budget": "Moyen", "bestSeason": "Été", "description": "Capitale culturelle allemande.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 20, "name": "Munich", "country": "Allemagne", "type": "Ville", "budget": "Moyen", "bestSeason": "Automne", "description": "Ville bavaroise.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 21, "name": "Londres", "country": "Royaume-Uni", "type": "Ville", "budget": "Élevé", "bestSeason": "Été", "description": "Grande métropole mondiale.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 22, "name": "Manchester", "country": "Royaume-Uni", "type": "Ville", "budget": "Moyen", "bestSeason": "Été", "description": "Ville sportive.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 23, "name": "Amsterdam", "country": "Pays-Bas", "type": "Ville", "budget": "Élevé", "bestSeason": "Printemps", "description": "Ville des canaux.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 24, "name": "Bruxelles", "country": "Belgique", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Capitale européenne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 25, "name": "Lisbonne", "country": "Portugal", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville historique et maritime.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 26, "name": "Porto", "country": "Portugal", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Ville du vin.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 27, "name": "Istanbul", "country": "Turquie", "type": "Ville", "budget": "Moyen", "bestSeason": "Automne", "description": "Ville entre deux continents.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 28, "name": "Ankara", "country": "Turquie", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Capitale politique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 29, "name": "Athènes", "country": "Grèce", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville antique grecque.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 30, "name": "Santorin", "country": "Grèce", "type": "Plage", "budget": "Élevé", "bestSeason": "Été", "description": "Île touristique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 31, "name": "New York", "country": "États-Unis", "type": "Ville", "budget": "Élevé", "bestSeason": "Automne", "description": "Ville emblématique mondiale.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 32, "name": "Los Angeles", "country": "États-Unis", "type": "Ville", "budget": "Élevé", "bestSeason": "Été", "description": "Ville du cinéma.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 33, "name": "Miami", "country": "États-Unis", "type": "Plage", "budget": "Élevé", "bestSeason": "Hiver", "description": "Ville balnéaire.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 34, "name": "Toronto", "country": "Canada", "type": "Ville", "budget": "Moyen", "bestSeason": "Été", "description": "Grande ville canadienne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 35, "name": "Montréal", "country": "Canada", "type": "Ville", "budget": "Moyen", "bestSeason": "Été", "description": "Ville francophone.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 36, "name": "Tokyo", "country": "Japon", "type": "Ville", "budget": "Élevé", "bestSeason": "Printemps", "description": "Ville moderne et traditionnelle.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 37, "name": "Osaka", "country": "Japon", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville gastronomique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 38, "name": "Séoul", "country": "Corée du Sud", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville technologique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 39, "name": "Bangkok", "country": "Thaïlande", "type": "Ville", "budget": "Petit", "bestSeason": "Hiver", "description": "Ville touristique asiatique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 40, "name": "Phuket", "country": "Thaïlande", "type": "Plage", "budget": "Moyen", "bestSeason": "Hiver", "description": "Île touristique.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 41, "name": "Dubai", "country": "Émirats Arabes Unis", "type": "Ville", "budget": "Élevé", "bestSeason": "Hiver", "description": "Ville de luxe moderne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+  { "id": 42, "name": "Abu Dhabi", "country": "Émirats Arabes Unis", "type": "Ville", "budget": "Élevé", "bestSeason": "Hiver", "description": "Capitale des Émirats.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 43, "name": "Doha", "country": "Qatar", "type": "Ville", "budget": "Élevé", "bestSeason": "Hiver", "description": "Ville moderne du Golfe.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 44, "name": "Le Caire", "country": "Égypte", "type": "Ville", "budget": "Petit", "bestSeason": "Hiver", "description": "Ville des pyramides.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 45, "name": "Tunis", "country": "Tunisie", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Capitale tunisienne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 46, "name": "Alger", "country": "Algérie", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Capitale algérienne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 47, "name": "Dakar", "country": "Sénégal", "type": "Ville", "budget": "Petit", "bestSeason": "Hiver", "description": "Ville côtière africaine.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 48, "name": "Nairobi", "country": "Kenya", "type": "Ville", "budget": "Petit", "bestSeason": "Été", "description": "Capitale d'Afrique de l'Est.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 49, "name": "Johannesburg", "country": "Afrique du Sud", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Ville économique africaine.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 50, "name": "Sydney", "country": "Australie", "type": "Ville", "budget": "Élevé", "bestSeason": "Été", "description": "Ville côtière australienne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 51, "name": "Melbourne", "country": "Australie", "type": "Ville", "budget": "Élevé", "bestSeason": "Été", "description": "Ville culturelle.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 52, "name": "Rio de Janeiro", "country": "Brésil", "type": "Plage", "budget": "Moyen", "bestSeason": "Été", "description": "Ville festive.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 53, "name": "São Paulo", "country": "Brésil", "type": "Ville", "budget": "Moyen", "bestSeason": "Printemps", "description": "Grande métropole brésilienne.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 54, "name": "Buenos Aires", "country": "Argentine", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Capitale culturelle d'Amérique du Sud.","image": "https://images.unsplash.com/photo-1548013146-72479768bada" },
+
+  { "id": 55, "name": "Santiago", "country": "Chili", "type": "Ville", "budget": "Petit", "bestSeason": "Printemps", "description": "Ville entourée de montagnes." }
+]
+

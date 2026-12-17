@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelSpot — Réservations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">TS</div>
+      <div>
+        <div class="brand-title">TravelSpot</div>
+        <div class="brand-sub">Gestion des réservations</div>
+      </div>
+    </div>
+    <nav class="navlinks">
+      <a href="index.html">Destinations</a>
+      <a class="active" href="reservations.html">Réservations</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section two-col">
+      <div class="panel">
+        <h2>Nouvelle réservation</h2>
+        <p class="muted">
+          Remplis le formulaire. Tu peux réserver un <strong>bus</strong>, <strong>train</strong> ou <strong>avion</strong>.
+        </p>
+
+        <form id="form" class="form">
+          <div class="row">
+            <div class="field">
+              <label>Nom complet</label>
+              <input id="fullName" class="input" placeholder="entre your name" required />
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input id="email" class="input" placeholder="entre your email" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label>Type de transport</label>
+              <select id="transportType" class="input" required>
+                <option value="bus">Bus</option>
+                <option value="train">Train</option>
+                <option value="plane">Avion</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Passagers</label>
+              <input id="passengers" class="input" type="number" min="1" max="10" value="1" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label>Départ</label>
+              <input id="from" class="input" placeholder="Ex: Casablanca" required />
+            </div>
+            <div class="field">
+              <label>Destination</label>
+              <input id="to" class="input" placeholder="Ex: Marrakech" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label>Date</label>
+              <input id="date" class="input" type="date" required />
+            </div>
+            <div class="field">
+              <label>Action</label>
+              <button class="btn" type="submit">Confirmer la réservation</button>
+            </div>
+          </div>
+
+          
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="section-head">
+          <h2>Mes réservations</h2>
+          <button id="refresh" class="btn btn-ghost">Actualiser</button>
+        </div>
+        <div id="list" class="list"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div><strong>presente par</strong> : Hamza ElHanchi & Reda Bentalha & Riad Regragui & Mahdi Safy.</div>
+      
+    </footer>
+  </main>
+
+  <script type="module" src="reservations.js"></script>
+</body>
+</html>
